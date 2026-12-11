@@ -1,0 +1,192 @@
+{
+  "avertissement": "Planches dessinées pour l'application, rangées à la manière du catalogue de pièces Fiat (ePER). Elles montrent l'agencement des pièces de la Fiat 500 1.2 8V 69 ch (moteur FIRE) ; les formes sont simplifiées, certaines longueurs raccourcies, et l'implantation sous le capot est à confirmer sur photo. Les numéros F… sont propres à l'appli, pas des références Fiat.",
+  "planches": [
+    { "code": "Fcapot", "titre": "Capot ouvert", "groupe": "1 · Moteur", "description": "Ce qu'on voit en levant le capot : niveaux à vérifier et batterie.", "positions": [
+      { "pos": 1, "cle": "boite-air", "nom": "Boîtier de filtre à air", "organe": "f500-filtre-air", "qte": "1", "remarque": "Posé sur le moteur" },
+      { "pos": 2, "cle": "bouchon-huile", "nom": "Bouchon de remplissage d'huile", "organe": "f500-huile-moteur", "qte": "1" },
+      { "pos": 3, "cle": "jauge", "nom": "Jauge d'huile", "organe": "f500-huile-moteur", "qte": "1", "remarque": "Poignée jaune" },
+      { "pos": 4, "cle": "vase-expansion", "nom": "Vase d'expansion", "organe": "f500-liquide-refroidissement", "qte": "1" },
+      { "pos": 5, "cle": "batterie", "nom": "Batterie", "organe": "f500-batterie", "qte": "1", "remarque": "À l'avant gauche" },
+      { "pos": 6, "cle": "bocal-frein", "nom": "Bocal de liquide de frein", "organe": "f500-liquide-frein", "qte": "1" },
+      { "pos": 7, "cle": "lave-glace", "nom": "Réservoir de lave-glace", "qte": "1" },
+      { "pos": 8, "cle": "traverse-avant", "nom": "Traverse avant", "qte": "1" }
+    ] },
+    { "code": "F103", "titre": "Bloc, culasse et supports", "groupe": "1 · Moteur", "moteur": true, "description": "Le bloc 4 cylindres FIRE, la culasse 8 soupapes et tout ce qui la ferme.", "positions": [
+      { "pos": 1, "cle": "bloc", "nom": "Bloc-cylindres", "qte": "1", "remarque": "4 cylindres en ligne, 1 242 cm³, fonte" },
+      { "pos": 2, "cle": "joint-culasse", "nom": "Joint de culasse", "qte": "1" },
+      { "pos": 3, "cle": "culasse", "nom": "Culasse", "qte": "1", "remarque": "Alu, 2 soupapes par cylindre" },
+      { "pos": 4, "cle": "arbre-cames", "nom": "Arbre à cames en tête", "qte": "1" },
+      { "pos": 5, "cle": "soupapes", "nom": "Soupapes et ressorts", "qte": "8" },
+      { "pos": 6, "cle": "joint-couvre", "nom": "Joint de couvre-culasse", "qte": "1", "remarque": "Suintement d'huile = joint à changer" },
+      { "pos": 7, "cle": "couvre-culasse", "nom": "Couvre-culasse", "qte": "1" },
+      { "pos": 8, "cle": "supports-moteur", "nom": "Supports moteur et biellette anti-couple", "organe": "f500-supports-moteur", "qte": "3", "remarque": "À-coups au démarrage = support fatigué" }
+    ] },
+    { "code": "F109", "titre": "Distribution", "groupe": "1 · Moteur", "moteur": true, "description": "La courroie qui fait tourner l'arbre à cames au rythme du vilebrequin, et la pompe à eau qu'elle entraîne.", "positions": [
+      { "pos": 1, "cle": "courroie-distribution", "nom": "Courroie de distribution", "organe": "f500-distribution", "qte": "1", "remarque": "À changer avec le galet et la pompe à eau, intervalle à vérifier dans le carnet" },
+      { "pos": 2, "cle": "galet-tendeur", "nom": "Galet tendeur", "organe": "f500-distribution", "qte": "1" },
+      { "pos": 3, "cle": "poulie-aac", "nom": "Poulie d'arbre à cames", "qte": "1" },
+      { "pos": 4, "cle": "pignon-vilo", "nom": "Pignon de vilebrequin", "qte": "1" },
+      { "pos": 5, "cle": "pompe-eau", "nom": "Pompe à eau", "organe": "f500-distribution", "qte": "1", "remarque": "Entraînée par la courroie de distribution" },
+      { "pos": 6, "cle": "carter-distribution", "nom": "Carter de distribution", "qte": "1" },
+      { "pos": 7, "cle": "poulie-vilo", "nom": "Poulie de vilebrequin", "qte": "1" }
+    ] },
+    { "code": "F115", "titre": "Lubrification", "groupe": "1 · Moteur", "moteur": true, "description": "L'huile : où on la verse, où on la vidange, ce qui la filtre et la fait circuler.", "positions": [
+      { "pos": 1, "cle": "bouchon-huile", "nom": "Bouchon de remplissage", "organe": "f500-huile-moteur", "qte": "1" },
+      { "pos": 2, "cle": "jauge", "nom": "Jauge d'huile", "organe": "f500-huile-moteur", "qte": "1" },
+      { "pos": 3, "cle": "filtre-huile", "nom": "Filtre à huile", "organe": "f500-huile-moteur", "qte": "1", "remarque": "Changé à chaque vidange" },
+      { "pos": 4, "cle": "joint-carter", "nom": "Joint de carter", "qte": "1" },
+      { "pos": 5, "cle": "carter-huile", "nom": "Carter d'huile", "qte": "1" },
+      { "pos": 6, "cle": "bouchon-vidange", "nom": "Bouchon de vidange et joint", "organe": "f500-huile-moteur", "qte": "1" },
+      { "pos": 7, "cle": "pompe-huile", "nom": "Pompe à huile", "qte": "1" },
+      { "pos": 8, "cle": "crepine", "nom": "Crépine", "qte": "1" }
+    ] },
+    { "code": "F121", "titre": "Refroidissement", "groupe": "1 · Moteur", "moteur": true, "description": "Le circuit d'eau : radiateur, ventilateur, vase et thermostat.", "positions": [
+      { "pos": 1, "cle": "radiateur", "nom": "Radiateur", "organe": "f500-liquide-refroidissement", "qte": "1" },
+      { "pos": 2, "cle": "motoventilateur", "nom": "Motoventilateur", "qte": "1" },
+      { "pos": 3, "cle": "vase-expansion", "nom": "Vase d'expansion", "organe": "f500-liquide-refroidissement", "qte": "1" },
+      { "pos": 4, "cle": "bouchon-vase", "nom": "Bouchon de vase", "qte": "1", "remarque": "Ne jamais l'ouvrir moteur chaud" },
+      { "pos": 5, "cle": "boitier-thermostat", "nom": "Boîtier de sortie d'eau", "qte": "1" },
+      { "pos": 6, "cle": "thermostat", "nom": "Thermostat", "qte": "1" },
+      { "pos": 7, "cle": "durites", "nom": "Durites de radiateur", "qte": "2" }
+    ] },
+    { "code": "F129", "titre": "Alimentation en air", "groupe": "1 · Moteur", "moteur": true, "description": "Le chemin de l'air, du filtre au collecteur d'admission.", "positions": [
+      { "pos": 1, "cle": "boite-air", "nom": "Boîtier de filtre à air", "qte": "1" },
+      { "pos": 2, "cle": "element-filtrant", "nom": "Élément filtrant", "organe": "f500-filtre-air", "qte": "1" },
+      { "pos": 3, "cle": "couvercle-boite", "nom": "Couvercle du boîtier", "qte": "1" },
+      { "pos": 4, "cle": "manchon-air", "nom": "Manchon d'air", "qte": "1" },
+      { "pos": 5, "cle": "boitier-papillon", "nom": "Boîtier papillon motorisé", "qte": "1", "remarque": "Ralenti instable = papillon encrassé, se nettoie" },
+      { "pos": 6, "cle": "collecteur-admission", "nom": "Collecteur d'admission", "qte": "1" },
+      { "pos": 7, "cle": "capteur-pression", "nom": "Capteur de pression d'admission", "qte": "1" }
+    ] },
+    { "code": "F130", "titre": "Injection et allumage", "groupe": "1 · Moteur", "moteur": true, "description": "L'essence arrive par les injecteurs ; la bobine et les bougies l'enflamment.", "positions": [
+      { "pos": 1, "cle": "injecteurs", "nom": "Injecteurs", "qte": "4" },
+      { "pos": 2, "cle": "rampe", "nom": "Rampe d'injection", "qte": "1" },
+      { "pos": 3, "cle": "bougies", "nom": "Bougies d'allumage", "organe": "f500-bougies", "qte": "4" },
+      { "pos": 4, "cle": "fils-bougies", "nom": "Fils de bougies", "organe": "f500-bougies", "qte": "4" },
+      { "pos": 5, "cle": "bobine", "nom": "Bobine d'allumage", "qte": "1", "remarque": "Raté d'allumage + voyant moteur : bobine ou bougie" },
+      { "pos": 6, "cle": "sonde-lambda-amont", "nom": "Sonde lambda amont", "qte": "1" },
+      { "pos": 7, "cle": "calculateur", "nom": "Calculateur moteur", "qte": "1" }
+    ] },
+    { "code": "F903", "titre": "Alternateur, clim et démarreur", "groupe": "1 · Moteur", "moteur": true, "description": "La courroie d'accessoires et ce qu'elle entraîne, et le démarreur.", "positions": [
+      { "pos": 1, "cle": "courroie-accessoires", "nom": "Courroie d'accessoires", "organe": "f500-courroie-accessoires", "qte": "1" },
+      { "pos": 2, "cle": "alternateur", "nom": "Alternateur", "qte": "1" },
+      { "pos": 3, "cle": "compresseur-clim", "nom": "Compresseur de climatisation", "qte": "1" },
+      { "pos": 4, "cle": "poulie-vilo", "nom": "Poulie de vilebrequin", "qte": "1" },
+      { "pos": 5, "cle": "demarreur", "nom": "Démarreur", "qte": "1" }
+    ] },
+    { "code": "F253", "titre": "Échappement", "groupe": "2 · Échappement", "moteur": true, "description": "Du collecteur à la sortie, avec le catalyseur juste derrière le moteur.", "positions": [
+      { "pos": 1, "cle": "collecteur", "nom": "Collecteur d'échappement", "qte": "1" },
+      { "pos": 2, "cle": "joint-collecteur", "nom": "Joint de collecteur", "qte": "1" },
+      { "pos": 3, "cle": "ecran-thermique", "nom": "Écran thermique", "qte": "1", "remarque": "Bruit de ferraille = écran desserré" },
+      { "pos": 4, "cle": "precatalyseur", "nom": "Catalyseur", "organe": "f500-echappement", "qte": "1" },
+      { "pos": 5, "cle": "sonde-lambda-aval", "nom": "Sonde lambda aval", "qte": "1" },
+      { "pos": 6, "cle": "tube-intermediaire", "nom": "Tube intermédiaire", "organe": "f500-echappement", "qte": "1" },
+      { "pos": 7, "cle": "silencieux", "nom": "Silencieux arrière", "organe": "f500-echappement", "qte": "1" },
+      { "pos": 8, "cle": "supports-echappement", "nom": "Silentblocs d'échappement", "qte": "3" }
+    ] },
+    { "code": "F301", "titre": "Embrayage et boîte de vitesses", "groupe": "3 · Boîte de vitesses", "description": "Du volant moteur à la commande par câbles : l'embrayage et la boîte 5 rapports.", "positions": [
+      { "pos": 1, "cle": "volant-moteur", "nom": "Volant moteur", "qte": "1" },
+      { "pos": 2, "cle": "disque-embrayage", "nom": "Disque d'embrayage", "organe": "f500-embrayage", "qte": "1" },
+      { "pos": 3, "cle": "mecanisme-embrayage", "nom": "Mécanisme d'embrayage", "organe": "f500-embrayage", "qte": "1" },
+      { "pos": 4, "cle": "butee-embrayage", "nom": "Butée d'embrayage", "organe": "f500-embrayage", "qte": "1" },
+      { "pos": 5, "cle": "boite-vitesses", "nom": "Boîte de vitesses 5 rapports", "qte": "1" },
+      { "pos": 6, "cle": "bouchons-boite", "nom": "Bouchons de remplissage et de vidange", "organe": "f500-huile-boite", "qte": "2" },
+      { "pos": 7, "cle": "cables-commande", "nom": "Câbles de commande de boîte", "qte": "2", "remarque": "Vitesses qui accrochent = câbles ou rotules" },
+      { "pos": 8, "cle": "cable-embrayage", "nom": "Câble d'embrayage", "qte": "1" }
+    ] },
+    { "code": "F407", "titre": "Train avant et suspension", "groupe": "4 · Train avant et direction", "description": "Suspension pseudo McPherson : un triangle en bas, l'amortisseur et son ressort au-dessus.", "positions": [
+      { "pos": 1, "cle": "pivot", "nom": "Porte-moyeu (pivot)", "qte": "2" },
+      { "pos": 2, "cle": "roulement-av", "nom": "Roulements de roue AV", "qte": "2", "remarque": "Grondement qui monte avec la vitesse" },
+      { "pos": 3, "cle": "triangle", "nom": "Triangles inférieurs", "qte": "2" },
+      { "pos": 4, "cle": "rotule-triangle", "nom": "Rotules de triangle", "qte": "2" },
+      { "pos": 5, "cle": "silentblocs-triangle", "nom": "Silentblocs de triangle", "qte": "4" },
+      { "pos": 6, "cle": "amortisseurs-av", "nom": "Amortisseurs AV", "organe": "f500-amortisseurs", "qte": "2" },
+      { "pos": 7, "cle": "ressorts-av", "nom": "Ressorts AV", "qte": "2" },
+      { "pos": 8, "cle": "coupelles", "nom": "Coupelles et butées d'amortisseur", "qte": "2", "remarque": "Claquement en braquant = coupelle" },
+      { "pos": 9, "cle": "barre-stab", "nom": "Barre stabilisatrice", "qte": "1" },
+      { "pos": 10, "cle": "biellettes-stab", "nom": "Biellettes de barre stabilisatrice", "qte": "2", "remarque": "Petits cognements sur route dégradée" }
+    ] },
+    { "code": "F409", "titre": "Transmissions (cardans)", "groupe": "4 · Train avant et direction", "description": "Les deux arbres qui portent le mouvement de la boîte aux roues avant.", "positions": [
+      { "pos": 1, "cle": "cardan-g", "nom": "Transmission gauche", "qte": "1" },
+      { "pos": 2, "cle": "cardan-d", "nom": "Transmission droite", "qte": "1" },
+      { "pos": 3, "cle": "soufflets", "nom": "Soufflets de cardan", "organe": "f500-soufflets-cardan", "qte": "4", "remarque": "Graisse projetée dans la roue = soufflet fendu" },
+      { "pos": 4, "cle": "ecrous-moyeu", "nom": "Écrous de moyeu", "qte": "2" }
+    ] },
+    { "code": "F419", "titre": "Direction assistée électrique", "groupe": "4 · Train avant et direction", "description": "Crémaillère et colonne avec son moteur d'assistance électrique (bouton City).", "positions": [
+      { "pos": 1, "cle": "cremaillere", "nom": "Crémaillère", "qte": "1" },
+      { "pos": 2, "cle": "soufflets-cremaillere", "nom": "Soufflets de crémaillère", "qte": "2" },
+      { "pos": 3, "cle": "biellettes-direction", "nom": "Biellettes de direction", "qte": "2" },
+      { "pos": 4, "cle": "rotules-direction", "nom": "Rotules de direction", "qte": "2" },
+      { "pos": 5, "cle": "colonne", "nom": "Colonne de direction", "qte": "1" },
+      { "pos": 6, "cle": "moteur-assistance", "nom": "Moteur d'assistance (Dualdrive)", "qte": "1", "remarque": "Voyant direction allumé = assistance coupée" },
+      { "pos": 7, "cle": "volant", "nom": "Volant", "qte": "1" }
+    ] },
+    { "code": "F501", "titre": "Train arrière", "groupe": "5 · Train arrière", "description": "Essieu de torsion : une poutre qui relie les deux roues, avec ressorts et amortisseurs séparés.", "positions": [
+      { "pos": 1, "cle": "essieu", "nom": "Essieu de torsion", "qte": "1" },
+      { "pos": 2, "cle": "silentblocs-essieu", "nom": "Silentblocs d'essieu", "qte": "2" },
+      { "pos": 3, "cle": "moyeu-ar", "nom": "Moyeux et roulements AR", "qte": "2" },
+      { "pos": 4, "cle": "ressorts-ar", "nom": "Ressorts AR", "qte": "2" },
+      { "pos": 5, "cle": "amortisseurs-ar", "nom": "Amortisseurs AR", "organe": "f500-amortisseurs", "qte": "2" },
+      { "pos": 6, "cle": "butees-ar", "nom": "Butées de suspension AR", "qte": "2" }
+    ] },
+    { "code": "F601", "titre": "Roues et pneus", "groupe": "6 · Roues et freins", "description": "Pneus, jantes et fixations. Pas de roue de secours d'origine : un kit anticrevaison.", "positions": [
+      { "pos": 1, "cle": "pneu-av", "nom": "Pneus AV", "organe": "f500-pneus-av", "qte": "2", "remarque": "Dimension à relever sur le flanc" },
+      { "pos": 2, "cle": "pneu-ar", "nom": "Pneus AR", "organe": "f500-pneus-ar", "qte": "2" },
+      { "pos": 3, "cle": "jante", "nom": "Jantes", "qte": "4" },
+      { "pos": 4, "cle": "valve", "nom": "Valves", "qte": "4" },
+      { "pos": 5, "cle": "vis-roue", "nom": "Vis de roue", "qte": "16", "remarque": "4 par roue" },
+      { "pos": 6, "cle": "kit-anticrevaison", "nom": "Kit anticrevaison", "qte": "1", "remarque": "À vérifier : roue de secours selon équipement" }
+    ] },
+    { "code": "F615", "titre": "Freins", "groupe": "6 · Roues et freins", "description": "Disques à l'avant, tambours à l'arrière, ABS.", "positions": [
+      { "pos": 1, "cle": "disque-av", "nom": "Disques AV", "organe": "f500-disques-av", "qte": "2" },
+      { "pos": 2, "cle": "plaquettes-av", "nom": "Plaquettes AV", "organe": "f500-plaquettes-av", "qte": "1 jeu" },
+      { "pos": 3, "cle": "etriers-av", "nom": "Étriers AV", "qte": "2" },
+      { "pos": 4, "cle": "tambours-ar", "nom": "Tambours AR", "organe": "f500-freins-ar", "qte": "2" },
+      { "pos": 5, "cle": "machoires-ar", "nom": "Mâchoires AR", "organe": "f500-freins-ar", "qte": "1 jeu" },
+      { "pos": 6, "cle": "cylindres-roue-ar", "nom": "Cylindres de roue AR", "qte": "2" },
+      { "pos": 7, "cle": "flexibles-frein", "nom": "Flexibles de frein", "qte": "4" },
+      { "pos": 8, "cle": "maitre-cylindre", "nom": "Maître-cylindre et bocal", "organe": "f500-liquide-frein", "qte": "1" },
+      { "pos": 9, "cle": "servofrein", "nom": "Servofrein", "qte": "1" },
+      { "pos": 10, "cle": "abs", "nom": "Bloc ABS", "qte": "1" },
+      { "pos": 11, "cle": "cables-frein-main", "nom": "Câbles de frein à main", "qte": "2" }
+    ] },
+    { "code": "F800", "titre": "Carrosserie extérieure", "groupe": "8 · Carrosserie", "description": "Les éléments de caisse, vus en éclaté.", "positions": [
+      { "pos": 1, "cle": "caisse", "nom": "Caisse noir nacré", "qte": "1" },
+      { "pos": 2, "cle": "capot", "nom": "Capot", "qte": "1" },
+      { "pos": 3, "cle": "bouclier-av", "nom": "Bouclier avant", "qte": "1" },
+      { "pos": 4, "cle": "bouclier-ar", "nom": "Bouclier arrière", "qte": "1" },
+      { "pos": 5, "cle": "porte-g", "nom": "Porte gauche", "qte": "1" },
+      { "pos": 6, "cle": "porte-d", "nom": "Porte droite", "qte": "1" },
+      { "pos": 7, "cle": "hayon", "nom": "Hayon", "qte": "1" },
+      { "pos": 8, "cle": "ailes-av", "nom": "Ailes avant", "qte": "2" },
+      { "pos": 9, "cle": "retroviseurs", "nom": "Rétroviseurs", "qte": "2", "remarque": "Coques noires" },
+      { "pos": 10, "cle": "essuie-glaces", "nom": "Essuie-glaces (AV et AR)", "organe": "f500-essuie-glaces", "qte": "3" },
+      { "pos": 11, "cle": "pare-brise", "nom": "Pare-brise", "qte": "1" }
+    ] },
+    { "code": "F881", "titre": "Intérieur", "groupe": "8 · Carrosserie", "description": "Planche de bord, sièges et banquette.", "positions": [
+      { "pos": 1, "cle": "planche-de-bord", "nom": "Planche de bord", "qte": "1" },
+      { "pos": 2, "cle": "combine", "nom": "Combiné d'instruments", "qte": "1" },
+      { "pos": 3, "cle": "siege-conducteur", "nom": "Siège conducteur", "qte": "1" },
+      { "pos": 4, "cle": "siege-passager", "nom": "Siège passager", "qte": "1" },
+      { "pos": 5, "cle": "banquette", "nom": "Banquette arrière", "qte": "1" },
+      { "pos": 6, "cle": "console", "nom": "Console centrale et levier", "qte": "1" },
+      { "pos": 7, "cle": "ceintures", "nom": "Ceintures de sécurité", "qte": "4" }
+    ] },
+    { "code": "F915", "titre": "Batterie et câblage", "groupe": "9 · Électricité", "description": "La batterie, les fusibles et les masses.", "positions": [
+      { "pos": 1, "cle": "batterie", "nom": "Batterie", "organe": "f500-batterie", "qte": "1" },
+      { "pos": 2, "cle": "cables-batterie", "nom": "Câbles de batterie", "qte": "2" },
+      { "pos": 3, "cle": "boite-fusibles-moteur", "nom": "Boîte à fusibles du compartiment moteur", "qte": "1" },
+      { "pos": 4, "cle": "boite-fusibles-habitacle", "nom": "Boîte à fusibles de l'habitacle", "qte": "1", "remarque": "Sous la planche de bord, côté conducteur" },
+      { "pos": 5, "cle": "tresse-masse", "nom": "Tresse de masse", "qte": "1" }
+    ] },
+    { "code": "F941", "titre": "Éclairage", "groupe": "9 · Électricité", "description": "Phares, feux de jour, antibrouillards et feux arrière.", "positions": [
+      { "pos": 1, "cle": "phares", "nom": "Phares", "organe": "f500-ampoules", "qte": "2" },
+      { "pos": 2, "cle": "feux-jour", "nom": "Feux de jour et clignotants AV", "organe": "f500-ampoules", "qte": "2" },
+      { "pos": 3, "cle": "antibrouillards", "nom": "Antibrouillards", "qte": "2" },
+      { "pos": 4, "cle": "repetiteurs", "nom": "Répétiteurs latéraux", "qte": "2" },
+      { "pos": 5, "cle": "feux-ar", "nom": "Feux arrière", "organe": "f500-ampoules", "qte": "2" },
+      { "pos": 6, "cle": "troisieme-feu", "nom": "Troisième feu stop", "qte": "1" },
+      { "pos": 7, "cle": "eclaireurs-plaque", "nom": "Éclaireurs de plaque", "qte": "2" }
+    ] }
+  ]
+}

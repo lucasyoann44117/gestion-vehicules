@@ -1,0 +1,111 @@
+/* Mode pro de la suite Y&S (12/12/2026, Yoann) : l'appli habillée comme les autres applis de la suite, façon
+   Microsoft 365 (Fluent 2). Règle commune : E:\claude\commun\suite\SUITE-PRO.md ; couleurs : suite.css (copie).
+   Rien ne change tant que <html data-gabarit="pro"> n'est pas posé (suite.js) : le mode perso (graphite, bleu
+   Atlantis, ambre) reste celui de tous les jours. Bascule : appui long sur « Version » (bas de la barre au PC, page Plus).
+   Remplace le gabarit « pro » maison du 11/12 (gabarit-pro.css + gabarit.js et son bouton rond). */
+
+/* Étape 1/3 : les variables de Véhicules prennent les couleurs de la suite (clair et sombre suivent tout seuls). */
+html[data-gabarit="pro"] {
+  --fond: var(--suite-fond);
+  --surface: var(--suite-surface);
+  --surface-2: var(--suite-surface-2);
+  --surface-3: var(--suite-surface-3);
+  --encre: var(--suite-texte);
+  --doux: var(--suite-texte-doux);
+  --tres-doux: var(--suite-texte-tres-doux);
+  --trait: var(--suite-trait);
+  --ombre: var(--suite-ombre);
+  --ombre-forte: var(--suite-ombre-forte);
+
+  /* La barre latérale devient un panneau gris clair, comme Outlook. */
+  --graphite: var(--suite-surface-2);
+  --graphite-2: var(--suite-surface-3);
+  --graphite-3: var(--suite-trait-fort);
+  --sur-graphite: var(--suite-texte);
+  --sur-graphite-doux: var(--suite-texte-doux);
+
+  /* Une seule couleur d'action : le bleu de la suite, sans dégradé. */
+  --atlantis: var(--suite-marque);
+  --atlantis-clair: var(--suite-marque-survol);
+  --atlantis-fonce: var(--suite-marque-presse);
+  --degrade-principal: linear-gradient(var(--suite-marque), var(--suite-marque));
+  --sur-principal: var(--suite-sur-marque);
+  --ambre: var(--suite-marque);
+  --lien: var(--suite-marque);
+
+  --ok: var(--suite-succes);
+  --ok-doux: var(--suite-succes-doux);
+  --att: var(--suite-alerte);
+  --att-doux: var(--suite-alerte-doux);
+  --mal: var(--suite-danger);
+  --mal-doux: var(--suite-danger-doux);
+
+  --titre: var(--suite-police-titre);
+  --texte: var(--suite-police-texte);
+  --r-s: var(--suite-r-petit);
+  --r: var(--suite-r-moyen);
+  --r-l: var(--suite-r-grand);
+}
+
+/* Étape 2/3 : habillage Fluent des éléments propres à Véhicules (repris du gabarit du 11/12). */
+html[data-gabarit="pro"] body { font-weight: 400; font-size: 14.5px; }
+html[data-gabarit="pro"] h1 { font-weight: 600; letter-spacing: 0; font-size: 1.75rem; }
+html[data-gabarit="pro"] h2, html[data-gabarit="pro"] h3 { letter-spacing: 0; }
+html[data-gabarit="pro"] a { font-weight: 600; }
+
+/* Barre latérale (PC) : élément choisi sur fond blanc avec un trait bleu à gauche. */
+html[data-gabarit="pro"] .barre { border-right: 1px solid var(--trait); }
+html[data-gabarit="pro"] .marque svg { filter: none; border-radius: 6px; }
+html[data-gabarit="pro"] .marque strong { font-weight: 600; letter-spacing: 0; font-size: 1.1rem; }
+html[data-gabarit="pro"] .barre nav a { border-radius: 4px; position: relative; font-weight: 400; }
+html[data-gabarit="pro"] .barre nav a:hover { background: rgb(0 0 0 / .05); }
+html[data-gabarit="pro"] .barre nav a.active { background: var(--surface); color: var(--encre); font-weight: 600; box-shadow: var(--ombre); }
+html[data-gabarit="pro"] .barre nav a.active svg { color: var(--atlantis); }
+html[data-gabarit="pro"] .barre nav a.active::before {
+  content: ""; position: absolute; left: 0; top: 25%; bottom: 25%; width: 3px; border-radius: 2px; background: var(--atlantis);
+}
+html[data-gabarit="pro"] .compte { border-radius: 4px; background: var(--surface); box-shadow: var(--ombre); }
+
+/* Boutons, puces, champs : coins de 4 px, pas d'ombre colorée. */
+html[data-gabarit="pro"] .btn { border-radius: 4px; box-shadow: none; font-weight: 600; min-height: 36px; }
+html[data-gabarit="pro"] .btn:hover { box-shadow: none; background: var(--surface-2); }
+html[data-gabarit="pro"] .btn.principal { box-shadow: none; }
+html[data-gabarit="pro"] .btn.principal:hover { background: var(--suite-marque-survol); }
+html[data-gabarit="pro"] .puce { border-radius: 4px; box-shadow: none; font-weight: 600; }
+html[data-gabarit="pro"] .puce.active { background: var(--atlantis); border-color: var(--atlantis); color: var(--suite-sur-marque); }
+html[data-gabarit="pro"] input, html[data-gabarit="pro"] select, html[data-gabarit="pro"] textarea {
+  border-radius: 4px; border-bottom: 1px solid var(--doux); background: var(--surface);
+}
+html[data-gabarit="pro"] .carte { border-radius: 8px; }
+
+/* Carte du véhicule (Bilan) : bandeau bleu de la suite, à la place du graphite dégradé. */
+html[data-gabarit="pro"] .hero {
+  background: linear-gradient(135deg, var(--suite-marque), var(--suite-marque-survol)); border-radius: 8px; box-shadow: var(--ombre-forte);
+}
+html[data-gabarit="pro"] .hero::after { opacity: .35; }
+html[data-gabarit="pro"] .tuile { border-radius: 4px; }
+
+/* Téléphone : barre du bas claire, onglet choisi en bleu, sans pastille dégradée. */
+@media (max-width: 760px) {
+  html[data-gabarit="pro"] .barre {
+    border-radius: 8px; border: 1px solid var(--trait);
+    background: color-mix(in srgb, var(--surface) 94%, transparent);
+    box-shadow: var(--suite-ombre-forte);
+  }
+  html[data-gabarit="pro"] .barre nav a { border-radius: 4px; color: var(--doux); }
+  html[data-gabarit="pro"] .barre nav a.active { background: transparent; box-shadow: none; color: var(--atlantis); }
+  html[data-gabarit="pro"] .barre nav a.active::before { left: 30%; right: 30%; top: auto; bottom: 0; width: auto; height: 3px; }
+}
+
+/* Écran de lancement : fond clair de la suite. */
+html[data-gabarit="pro"] .ecran-chargement { background: var(--fond); color: var(--encre); }
+
+/* Étape 3/3 : place de la barre de suite (48 px en haut) : la barre latérale du PC et les en-têtes collants
+   s'arrêtent dessous au lieu de passer dessous. */
+html[data-gabarit="pro"] .tete { top: var(--suite-hauteur-barre); }
+@media (min-width: 761px) {
+  html[data-gabarit="pro"] .barre { top: var(--suite-hauteur-barre); height: calc(100vh - var(--suite-hauteur-barre)); }
+}
+
+/* Lignes « Version » (appui long = bascule, les deux modes) : pas de sélection ni de menu « copier » pendant l'appui. */
+[data-suite-version] { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
