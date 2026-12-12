@@ -1,0 +1,171 @@
+/* Suite Y&S, Édition Entreprise (12/12/2026, Yoann) : l'appli habillée comme les autres applis de la suite.
+   Charte validée le 12/12/2026 : E:\claude\commun\suite\charte\ (planches 1 et 2) ; règle : SUITE-PRO.md ; couleurs :
+   suite.css (copie). Rien ne change tant que <html data-gabarit="pro"> n'est pas posé (suite.js) : le mode perso
+   (graphite, bleu Atlantis, ambre) reste celui de tous les jours.
+   Bascule : rond « Y&S » en haut à droite de chaque page (Tete.razor), emblème Y&S de la barre de suite pour revenir,
+   ou appui long sur « Version ». Remplace le gabarit « pro » maison du 11/12 (gabarit-pro.css + gabarit.js). */
+
+/* Étape 1/3 : les variables de Véhicules prennent les couleurs de la suite (clair et sombre suivent tout seuls). */
+html[data-gabarit="pro"] {
+  --fond: var(--suite-fond);
+  --surface: var(--suite-surface);
+  --surface-2: var(--suite-surface-2);
+  --surface-3: var(--suite-surface-3);
+  --encre: var(--suite-texte);
+  --doux: var(--suite-texte-doux);
+  --tres-doux: var(--suite-texte-tres-doux);
+  --trait: var(--suite-trait);
+  --ombre: var(--suite-ombre);
+  --ombre-forte: var(--suite-ombre-forte);
+
+  /* La barre latérale devient un panneau gris clair, comme Outlook. */
+  --graphite: var(--suite-surface-2);
+  --graphite-2: var(--suite-surface-3);
+  --graphite-3: var(--suite-trait-fort);
+  --sur-graphite: var(--suite-texte);
+  --sur-graphite-doux: var(--suite-texte-doux);
+
+  /* Couleur d'action : le bleu Y&S ; l'action principale en dégradé bleu → cyan (charte, planche 1). */
+  --atlantis: var(--suite-marque);
+  --atlantis-clair: var(--suite-marque-survol);
+  --atlantis-fonce: var(--suite-marque-presse);
+  --degrade-principal: linear-gradient(90deg, var(--suite-bouton-debut), var(--suite-bouton-fin));
+  --sur-principal: #FFFFFF;
+  --ambre: var(--suite-marque);
+  --lien: var(--suite-marque);
+
+  --ok: var(--suite-succes);
+  --ok-doux: var(--suite-succes-doux);
+  --att: var(--suite-alerte);
+  --att-doux: var(--suite-alerte-doux);
+  --mal: var(--suite-danger);
+  --mal-doux: var(--suite-danger-doux);
+
+  --titre: var(--suite-police-titre);
+  --texte: var(--suite-police-texte);
+  --r-s: var(--suite-r-petit);
+  --r: var(--suite-r-moyen);
+  --r-l: var(--suite-r-grand);
+}
+
+/* Étape 2/3 : habillage des éléments propres à Véhicules, selon la charte Y&S. */
+html[data-gabarit="pro"] body { font-weight: 400; font-size: 14.5px; }
+html[data-gabarit="pro"] h1 { font-weight: 600; letter-spacing: 0; font-size: 1.75rem; }
+html[data-gabarit="pro"] h2, html[data-gabarit="pro"] h3 { letter-spacing: 0; }
+html[data-gabarit="pro"] a { font-weight: 600; }
+
+/* Barre latérale (PC) : élément choisi sur fond blanc avec un trait bleu à gauche. */
+html[data-gabarit="pro"] .barre { border-right: 1px solid var(--trait); }
+/* Le logo « Mes véhicules » ferait doublon avec la barre de suite (médaillon + « Véhicules ») : caché dans la suite. */
+html[data-gabarit="pro"] .marque { display: none; }
+html[data-gabarit="pro"] .barre nav { margin-top: 8px; }
+html[data-gabarit="pro"] .barre nav a { border-radius: 4px; position: relative; font-weight: 400; }
+html[data-gabarit="pro"] .barre nav a:hover { background: rgb(0 0 0 / .05); }
+html[data-gabarit="pro"] .barre nav a.active { background: var(--surface); color: var(--encre); font-weight: 600; box-shadow: var(--ombre); }
+html[data-gabarit="pro"] .barre nav a.active svg { color: var(--atlantis); }
+html[data-gabarit="pro"] .barre nav a.active::before {
+  content: ""; position: absolute; left: 0; top: 25%; bottom: 25%; width: 3px; border-radius: 2px; background: var(--atlantis);
+}
+html[data-gabarit="pro"] .compte { border-radius: 4px; background: var(--surface); box-shadow: var(--ombre); }
+
+/* Boutons, puces, champs : arrondis de la charte (8 bouton, 12 carte, 4 champ), zone de toucher de 44 px. */
+html[data-gabarit="pro"] .btn { border-radius: 8px; box-shadow: none; font-weight: 600; min-height: 44px; }
+html[data-gabarit="pro"] .btn:hover { box-shadow: var(--suite-ombre-survol); background: var(--surface-2); }
+html[data-gabarit="pro"] .btn.principal { box-shadow: 0 8px 18px rgb(31 111 224 / .30); }
+html[data-gabarit="pro"] .btn.principal:hover { background: var(--degrade-principal); filter: brightness(1.06); }
+html[data-gabarit="pro"] .puce { border-radius: 8px; box-shadow: none; font-weight: 600; }
+html[data-gabarit="pro"] .puce.active { background: var(--atlantis); border-color: var(--atlantis); color: var(--suite-sur-marque); }
+html[data-gabarit="pro"] input, html[data-gabarit="pro"] select, html[data-gabarit="pro"] textarea {
+  border-radius: 4px; border-bottom: 1px solid var(--doux); background: var(--surface);
+}
+html[data-gabarit="pro"] .carte { border-radius: 12px; border: 1px solid var(--trait); }
+
+/* Carte du véhicule (Bilan) : le bleu du cadre de la suite, à la place du graphite dégradé. */
+html[data-gabarit="pro"] .hero {
+  background: linear-gradient(135deg, var(--suite-cadre-haut), var(--suite-cadre-milieu) 70%, var(--suite-cadre-bas) 140%);
+  border-radius: 12px; box-shadow: var(--ombre-forte);
+}
+html[data-gabarit="pro"] .hero::after { opacity: .35; }
+html[data-gabarit="pro"] .tuile { border-radius: 8px; }
+
+/* Téléphone : barre du bas claire, onglet choisi en bleu, sans pastille dégradée. */
+@media (max-width: 760px) {
+  html[data-gabarit="pro"] .barre {
+    border-radius: 8px; border: 1px solid var(--trait);
+    background: color-mix(in srgb, var(--surface) 94%, transparent);
+    box-shadow: var(--suite-ombre-forte);
+  }
+  html[data-gabarit="pro"] .barre nav a { border-radius: 4px; color: var(--doux); }
+  html[data-gabarit="pro"] .barre nav a.active { background: transparent; box-shadow: none; color: var(--atlantis); }
+  html[data-gabarit="pro"] .barre nav a.active::before { left: 30%; right: 30%; top: auto; bottom: 0; width: auto; height: 3px; }
+}
+
+/* ---------- Graphiques façon Power BI (12/12/2026 Yoann, charte Y&S §6 : « le futur standard ») ----------
+   Séries de la charte (--suite-serie-1 à 6), barres pleines et plates, légende en ronds, chiffres semi-gras.
+   Le mode perso garde ses couleurs vives et ses barres arrondies. */
+
+/* Couleurs des types de dépense : chacune prend une série de la charte, toujours la même (graphique, légende, puces). */
+html[data-gabarit="pro"] {
+  --c-entretien: var(--suite-serie-1);     /* entretien : bleu Y&S */
+  --c-pneus: var(--suite-serie-2);         /* pneus : marine */
+  --c-reparation: var(--suite-serie-3);    /* réparation : orange */
+  --c-ct: var(--suite-serie-4);            /* contrôle technique : violet */
+  --c-carrosserie: var(--suite-serie-5);   /* carrosserie : sarcelle */
+  --c-autre: var(--suite-serie-6);         /* autre : or */
+  --c-admin: var(--suite-texte-tres-doux); /* administratif : gris */
+}
+
+/* Coûts par année (barres empilées) : colonnes plates, quadrillage très léger, valeurs semi-grasses. */
+html[data-gabarit="pro"] .barres::before {                                                     /* lignes horizontales du quadrillage */
+  background: repeating-linear-gradient(to top, color-mix(in srgb, var(--suite-trait) 70%, transparent) 0 1px, transparent 1px 25%); }
+html[data-gabarit="pro"] .pile { border-radius: 2px 2px 0 0; }                                 /* haut de colonne à 2 px, pied droit */
+html[data-gabarit="pro"] .pile i + i { border-bottom-width: 1px; }                             /* séparation fine entre deux types */
+html[data-gabarit="pro"] .barre-annee .valeur { font-weight: 600; font-size: 12px; }           /* montant au-dessus de la colonne */
+html[data-gabarit="pro"] .barre-annee .an { font-weight: 400; font-size: 12px; color: var(--suite-texte-doux); }   /* année sur l'axe, grise */
+html[data-gabarit="pro"] a.barre-annee:hover .pile { filter: none; outline: 1px solid var(--suite-marque); }   /* survol : liseré bleu */
+@media (max-width: 760px) {
+  html[data-gabarit="pro"] a.barre-annee .pile { border-radius: 0 2px 2px 0; }                 /* téléphone : barres couchées, bout à 2 px */
+  html[data-gabarit="pro"] a.barre-annee .pile i + i { border-left-width: 1px; }               /* séparation fine */
+}
+
+/* Classements (jauges horizontales) : barres fines et plates, bleu plein au lieu du dégradé. */
+html[data-gabarit="pro"] .jauge { height: 8px; border-radius: 2px; }                            /* piste fine */
+html[data-gabarit="pro"] .jauge i,
+html[data-gabarit="pro"] .cause-tete .jauge i { background: var(--suite-serie-1); border-radius: 2px; }   /* remplissage plat */
+html[data-gabarit="pro"] .classement strong { font-weight: 600; }                                /* montant semi-gras */
+
+/* Jauges de vie des pièces et anneaux d'usure : plats, bouts droits. */
+html[data-gabarit="pro"] .jauge-vie, html[data-gabarit="pro"] .jauge-vie i { border-radius: 2px; }   /* jauge de vie plate */
+html[data-gabarit="pro"] .anneau .trace { stroke-linecap: butt; }                                /* anneau à bouts droits (jauge Power BI) */
+html[data-gabarit="pro"] .anneau text { font-weight: 600; }                                      /* pourcentage semi-gras */
+
+/* Tableaux sous les graphiques : en-têtes en casse normale, comme un tableau Power BI. */
+html[data-gabarit="pro"] .tableau th { text-transform: none; letter-spacing: 0; font-weight: 600; }
+
+/* Légendes : petits ronds de 8 px. */
+html[data-gabarit="pro"] .legende { font-weight: 400; font-size: 13px; }                         /* légende sobre */
+html[data-gabarit="pro"] .legende i { width: 8px; height: 8px; border-radius: 50%; }             /* pastille ronde */
+
+/* Cartes d'indicateur (chiffres clés et tuiles du véhicule) : libellé simple, chiffre semi-gras, trait bleu en haut. */
+html[data-gabarit="pro"] .stat span { text-transform: none; letter-spacing: 0; font-weight: 400; font-size: 13px; }   /* libellé sans majuscules */
+html[data-gabarit="pro"] .stat strong { font-weight: 600; }                                      /* chiffre semi-gras */
+html[data-gabarit="pro"] .stat.carte { border-top: 3px solid var(--suite-serie-1); }             /* fin trait de série en haut */
+html[data-gabarit="pro"] .stat.mise-en-avant { border-top-color: transparent; }                  /* la carte bleue n'en a pas besoin */
+html[data-gabarit="pro"] .tuile span { text-transform: none; letter-spacing: 0; font-weight: 400; }   /* tuiles du véhicule : libellé simple */
+html[data-gabarit="pro"] .tuile strong { font-weight: 600; }                                     /* valeur semi-grasse */
+
+/* Écran de lancement : fond clair de la suite. */
+html[data-gabarit="pro"] .ecran-chargement { background: var(--fond); color: var(--encre); }
+
+/* Étape 3/3 : place de la barre de suite en haut : la barre latérale du PC et les en-têtes collants s'arrêtent dessous
+   au lieu de passer dessous. Au téléphone, l'en-tête n'a plus à laisser la place de l'encoche : la barre la prend. */
+html[data-gabarit="pro"] .tete { top: var(--suite-hauteur-totale); }
+@media (min-width: 761px) {
+  html[data-gabarit="pro"] .barre { top: var(--suite-hauteur-totale); height: calc(100vh - var(--suite-hauteur-totale)); }
+}
+@media (max-width: 760px) {
+  html[data-gabarit="pro"] .tete { padding-top: 8px; }
+}
+
+/* Lignes « Version » (appui long = bascule, les deux modes) : pas de sélection ni de menu « copier » pendant l'appui. */
+[data-suite-version] { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
